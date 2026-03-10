@@ -1,0 +1,7 @@
+{
+  "GoalReportSearch": {
+    "FilterLabel": "Find a goal",
+    "FilterPlaceholder": "Search goals by name",
+    "NoMatches": "No goals match the current search."
+  }
+}
